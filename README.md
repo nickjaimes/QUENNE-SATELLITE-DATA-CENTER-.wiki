@@ -1,3 +1,7 @@
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/be674159-9f8b-4026-a742-7efe25a49096" />
+
+
 QUANTUM EDGE NEUROMORPHIC ENGINE (QUENNE)
 
 <div align="center">https://img.shields.io/badge/QUENNE-Quantum_Edge_Neuromorphic_Engine-blue
